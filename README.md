@@ -1,9 +1,9 @@
 <!-- Animated Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Your%20Name&fontSize=48&animation=fadeIn&fontAlignY=35" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Parneet%20Kaur&fontSize=48&animation=fadeIn&fontAlignY=35" width="100%" />
 
 <!-- Animated Typing Intro -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi+there,+I'm+YourName!;B.Tech+CSE+Student;Java+%26+Backend+Developer;Building+Real-World+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi+there,+I'm+Parneet+Kaur!;B.Tech+CSE+Student;Java+%26+Backend+Developer;Building+Real-World+Systems" alt="Typing SVG" />
 </p>
 
 <!-- Right-Aligned Coding GIF -->
