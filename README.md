@@ -1,16 +1,30 @@
-## Hi there 👋
+<!-- Animated Wave Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Your%20Name&fontSize=48&animation=fadeIn&fontAlignY=35" width="100%" />
 
-<!--
-**ParneetKaur4906/ParneetKaur4906** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- Animated Typing Intro -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi+there,+I'm+YourName!;B.Tech+CSE+Student;Java+%26+Backend+Developer;Building+Real-World+Systems" alt="Typing SVG" />
+</p>
 
-Here are some ideas to get you started:
+<!-- Right-Aligned Coding GIF -->
+<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding animation" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+- 🎓 B.Tech CSE Student at Chitkara University
+- 💻 Focused on **Java**, Python, Spring Boot, SQL, and Data Structures
+- 🌱 Currently building backend-focused projects
+- 📫 Reach me at: **parneetkaur4906@gmail.com**
+
+---
+
+### Tech Stack
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,postgres,git,github,vscode,idea" />
+</p>
+
+---
+
+### GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ParneetKaur4906&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+</p>
